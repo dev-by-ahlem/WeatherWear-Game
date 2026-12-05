@@ -622,7 +622,7 @@ async function showNextCity() {
 // ==============================================
 function startRoundTimer() {
   // Each round starts fresh from 3 seconds
-  let roundTimeLeft = 3;
+  let roundTimeLeft = 5;
 
   // Stop any previous round timer that might still be running
   if (roundTimerID) clearInterval(roundTimerID);
