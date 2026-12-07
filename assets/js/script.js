@@ -138,7 +138,7 @@ const GAME_DURATION = 45;
 // How many outfit cards are shown per round (1 correct + 8 wrong distractors)
 const CARDS_PER_ROUND = 9;
 // winner sound
-const soundWin = new Audio('../assets/images/winner-sound.mp3');
+const soundWin = new Audio('assets/images/winner-sound.mp3');
 
 // ==============================================
 //  SECTION 4: GAME Variables
